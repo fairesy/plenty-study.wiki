@@ -1,3 +1,4 @@
+![자료구조 분류](http://cfile25.uf.tistory.com/image/23202B4C53FDC5600C74C3)
 ![array](http://2.bp.blogspot.com/-R51P_y52vCM/TdE2DRCLt6I/AAAAAAAAAG4/yoPfEOLIhso/s1600/one_diamentional-array.gif)
 ### 배열Array이란
 선형자료구조인 리스트List의 구현방식 중 하나. 다른 하나는 연결리스트(링크드리스트)이다. 
