@@ -16,10 +16,10 @@
 JAVA에서는 구현방법이 2가지가 있다. 
 
  (1) 배열을 이용한 구현 
+
 ![stack in array](http://www.cs.uwec.edu/~stevende/cs245/labs/lab04-StackQDS/stackQds_files/image004.gif)
 
 Code-
-package ds_practice;
 
 public class ArrayStack {
 	private int top;
