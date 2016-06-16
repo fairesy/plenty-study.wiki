@@ -128,3 +128,7 @@ public class ListStack {
 		return item;
 	}
 }
+참고
+
+http://muckycode.blogspot.kr/2015/01/stack.html
+http://warmz.tistory.com/entry/%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0-%EC%8A%A4%ED%83%9DStack-%EB%A7%81%ED%81%AC%EB%93%9C%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EA%B8%B0%EB%B0%98
