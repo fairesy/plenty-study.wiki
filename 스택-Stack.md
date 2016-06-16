@@ -21,7 +21,7 @@ JAVA에서는 구현방법이 2가지가 있다.
 ![stack in array](http://www.cs.uwec.edu/~stevende/cs245/labs/lab04-StackQDS/stackQds_files/image004.gif)
 
 Code-
-
+```java
 public class ArrayStack {
 	private int top;
 	private int maxSize;
@@ -73,12 +73,12 @@ public class ArrayStack {
 		return item;
 	}
 }
-
+```
  (2) 연결 리스트를 이용한 구현
 
 ![stack in linked list](http://flylib.com/books/2/264/1/html/2/images/fig19-2.jpg)
 
-Code-
+```java
 public class ListStack {
 	private Node top;
 
@@ -128,6 +128,7 @@ public class ListStack {
 		return item;
 	}
 }
+```
 참고
 
 http://muckycode.blogspot.kr/2015/01/stack.html
