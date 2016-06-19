@@ -129,7 +129,24 @@ public class ListStack {
 	}
 }
 ```
+
+왜 쓰니?
+쓰는 데는 다음과 같다고 한다. 
+(1) 역순 문자열 만들기
+(2) 시스템 스택 (확실히 OS내에선 여러 번 쓰는 듯 하다)
+(3) 수식의 후위 표기법 전환
+(4) 괄호 검사 (), {}, [] (를 넣어놓고, )가 나올때까지 POP을 안하는 것. 문장완료후 스택에 뭐가 있으면 오류.
+
+요래서 쓴다고 한다. 
+
+장단점
+스택 자체의 장단점 보다는, 스택을 구현할 때 array, linked list로 사용할 때의 장단점이 있음.
+
+배열로 하면 - 용량이 제한되지만 구현이 비교적 간단함
+연결 리스트로 하면 - 용량이 자유롭지만 구현이 귀차늠(비교적 복잡함)
+
 참고
 
 http://muckycode.blogspot.kr/2015/01/stack.html
 http://warmz.tistory.com/entry/%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0-%EC%8A%A4%ED%83%9DStack-%EB%A7%81%ED%81%AC%EB%93%9C%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EA%B8%B0%EB%B0%98
+http://djeong.kunsan.ac.kr/teaching/07.01.spring.DataStructure/07-Stack.pdf
