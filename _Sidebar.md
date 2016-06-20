@@ -4,6 +4,7 @@
 * [[배열 Array | 배열 Array]]
 * [[스택 Stack | 스택 Stack]]
 * [[큐 Queue | 큐 Queue]]
+* [[리스트 List | 리스트 List]]
 
 ### 네트워크 
 
