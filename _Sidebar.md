@@ -9,10 +9,10 @@
 ### 네트워크 
 
 ### 프론트
-**CSS**    
+  **CSS**    
 * [[레이아웃 : position과 float|레이아웃 : position과 float]]
 
-**JS**    
+  **JS**    
 * [[promise|promise]]
 
 ### 백엔드 
