@@ -1,5 +1,5 @@
 #### 정의
-![queue](http://cfile28.uf.tistory.com/image/2170CA4D557A86B117B3F7)
+![queue](http://cfile28.uf.tistory.com/image/2170CA4D557A86B117B3F7)    
 **큐 Queue**는 데이터의 삽입이 한쪽 끝(뒤 rear)에서 이루어지고, 삭제는 다른 쪽 끝(앞 front)에서 이루어지는 리스트이다. 가장 흔히 가게의 카운터 앞에서 사람들이 한 줄로 서서 기다리는 걸 생각하면 된다. 먼저 온 사람이 먼저 일을 본다. 즉, 큐는 선입선출(FIFO, First In First Out) 리스트이다. 같은 말로 후입후출(LILO, Last In Last Out)이라 부르기도 한다. 
 
 #### 왜 쓰니?
