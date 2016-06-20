@@ -19,9 +19,9 @@ position값을 따로 지정하지 않을 경우, 기본 값은 **static**이다
 ```css
 /*위에서 20px, 왼쪽에서 20px 떨어진 곳에 위치시키겠다!*/
 .relative{
-position : relative;
-top : 20px;
-left : 20px;
+  position : relative;
+  top : 20px;
+  left : 20px;
 }
 ```
 >오프셋 프로퍼티의 값은 px, %, em 단위로 지정한다.     
@@ -32,3 +32,6 @@ left : 20px;
 #### position : absolute 
 absolute는 뷰포트에 상대적으로 위치가 지정되는 게 아니라 가장 가까운 곳에 위치한 조상 엘리먼트에 상대적으로 위치가 지정된다는 점을 제외하면 fixed와 비슷하게 동작한다. **위치가 지정된** 가까운 부모 엘리먼트가 없을 경우, 문서 본문(document body)을 기준으로 위치가 정해지게 된다. **위치가 지정된**이라는 것은 `static`이 아닌 position값이 지정되어 있는 것을 말한다.    
 보통은 기준이 되는 부모 엘리먼트에 `position : relative;`를 지정해두고, 그 안에서 각각의 자식요소들을 `position : absolute;`로 위치시킨다. 
+
+#### 참고
+[CSS 레이아웃을 배웁시다](http://ko.learnlayout.com/position.html)
