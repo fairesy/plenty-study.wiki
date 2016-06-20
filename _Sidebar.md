@@ -9,8 +9,7 @@
 
 ### 프론트
 **CSS**    
-* [[position|position]]
-* [[float|float]]
+* [[레이아웃 : position과 float|레이아웃 : position과 float]]
 
 **JS**    
 * [[promise|promise]]
