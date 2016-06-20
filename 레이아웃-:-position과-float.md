@@ -56,5 +56,17 @@ div{
 
 인데, 2번째 단락이 4번째 단락이 왼쪽으로 가는 것을 막는 것이다. 이러한 문제를 해결하기 위해 일반적으로 쓰는 방법이 **clear**프로퍼티를 쓰는 것이다. 
 
+#### clear : float 제거하기
+`clear`프로퍼티로는 `left`, `right`, `both`, `auto`를 적용할 수 있다. 
+
+`clear : left;`라고 지정할 경우, 박스의 왼쪽에 다른 요소가 위치하지 못하게 하는 효과를 얻을 수 있다. 
+```css
+.clear{
+  float : left;
+} 
+```
+위의 예에서 4번째 단락에만 `float : left`를 적용할 경우, 4번째 단락 왼쪽에 다른 요소가 위치할 수 없게 되기 때문에 의도했던 레이아웃을 잡을 수 있게 된다. 
+![Imgur](http://i.imgur.com/ySRyvZp.png)
+
 #### 참고
 [CSS 레이아웃을 배웁시다](http://ko.learnlayout.com/position.html)
