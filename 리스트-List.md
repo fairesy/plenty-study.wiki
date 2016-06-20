@@ -37,6 +37,7 @@ remove    (객체 또는 인덱스로 값을 지정하여 지운다)
 구현으로 확인하는게 젤 좋으다.    
 우선 복붙 하겠음    
     
+```java
 import java.util.ArrayList;
 public class TestList {
     public static void main(String[] args) {
@@ -54,3 +55,4 @@ public class TestList {
         System.out.println(pitches.remove(0));
     }
 }
+```
