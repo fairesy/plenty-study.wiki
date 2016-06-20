@@ -71,7 +71,12 @@ div{
 같은 방식으로 박스의 오른쪽을 비우거나, 양쪽을 다 비울 수도 있다. 
 
 #### clearfix 핵 : float 부모 요소의 문제점 해결책
-부모 요소가 float 요소들만들 포함한다면, 일부 브라우저는 부모 요소의 높이를 0픽셀로 처리한다...! 그래서 본문 레이아웃을 float를 사용해서 다단 레이아웃으로 잡고 그 아래에 footer가 오도록 한다고 하면 흔히 이런 문제가 생긴다. 
+
+clearing은 두 가지 경우에 필요하다.
+- 1) float요소의 높이가 non-float요소보다 클 때
+- 2) 부모 요소가 float 요소들만을 포함할 때 
+
+2)의 경우, 부모 요소가 float 요소들만들 포함한다면 일부 브라우저는 부모 요소의 높이를 0픽셀로 처리한다...! 그래서 본문 레이아웃을 float를 사용해서 다단 레이아웃으로 잡고 그 아래에 footer가 오도록 한다고 하면 흔히 이런 문제가 생긴다. 
 ![Imgur](http://i.imgur.com/rvNbxh1.png)
 float요소들을 가지고 있는 부모 요소의 높이 0픽셀인줄 알고 footer가 저렇게 위로 가는 것이다. 이러한 문제를 해결하기 위한 것이 **clearfix 핵**이라 불리는 방법이다.    
 
@@ -88,6 +93,34 @@ float요소들을 가지고 있는 부모 요소의 높이 0픽셀인줄 알고 
 }
 ```
 ![Imgur](http://i.imgur.com/AgJWeD6.png)
+
+clearing은 여러 방식으로 가능하다. 
+```css
+.clearfix:before, .clearfix:after { 
+  content: "";
+  display: table; 
+}
+.clearfix:after {
+  clear: both; 
+}
+.clearfix {
+  zoom: 1; /* IE6&7 */ 
+}
+```
+이런 복잡한 방식도 있음....
+
+혹은 이제는 별로 권장하지 않지만, float요소들 다음에 오는 요소(footer같은, 문제가 되는 요소)에 clear속성을 줘서 해결하는 방법도 있다. 
+그러니까
+```css
+footer{
+  clear:both;
+}
+```
+로 해도 원하는 결과를 얻을 수 있다. 
+다만 이건 요소들의 순서가 좀 바뀐다거나 하면 문제가 될 수 있음. 
+
+[참고링크1](http://aboooks.tistory.com/328)
+[참고링크2](https://css-tricks.com/snippets/css/clear-fix/)
 
 #### 참고
 [CSS 레이아웃을 배웁시다](http://ko.learnlayout.com/position.html)
