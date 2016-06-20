@@ -8,10 +8,11 @@
 ### 네트워크 
 
 ### 프론트
-  #### CSS
-    * [[position|position]]
-    * [[float|float]]
-  #### JS
-    * [[promise|promise]]
+##### CSS    
+* [[position|position]]
+* [[float|float]]
+
+##### JS    
+* [[promise|promise]]
 
 ### 백엔드 
