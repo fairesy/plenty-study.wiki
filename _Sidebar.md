@@ -6,7 +6,10 @@
 * [[큐 Queue | 큐 Queue]]
 * [[리스트 List | 리스트 List]]
 * [[연결 리스트 Linked List | 연결 리스트 Linked List]]
-* [[트리 Tree | 트리 Tree]]
+* [[트리 Tree | 트리 Tree]]    
+----
+* [[정렬 알고리즘 sorting | 정렬 알고리즘 sorting]]
+* [[탐색 알고리즘 searching | 탐색 알고리즘 searching]]
 
 ### 네트워크 
 
