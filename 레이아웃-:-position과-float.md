@@ -68,5 +68,7 @@ div{
 위의 예에서 4번째 단락에만 `float : left`를 적용할 경우, 4번째 단락 왼쪽에 다른 요소가 위치할 수 없게 되기 때문에 의도했던 레이아웃을 잡을 수 있게 된다. 
 ![Imgur](http://i.imgur.com/ySRyvZp.png)
 
+같은 방식으로 박스의 오른쪽을 비우거나, 양쪽을 다 비울 수도 있다. 
+
 #### 참고
 [CSS 레이아웃을 배웁시다](http://ko.learnlayout.com/position.html)
