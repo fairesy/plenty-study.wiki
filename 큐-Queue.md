@@ -14,6 +14,17 @@
 
 가 있다. 
 
-빈 큐에서 Dequeue를 하려고 하면 **undeflow** 예외가, 꽉 찬 큐에 EnQueue하려고 하면 **overflow** 예외가 난다. 
+- 데이터를 읽는 peek 연산도 있다. 
+
+빈 큐에서 Dequeue를 하려고 하면 **underflow** 예외가, 꽉 찬 큐에 EnQueue하려고 하면 **overflow** 예외가 난다. 
 
 #### and 구현
+- **배열**로 구현
+스택처럼 배열로 큐를 구현할 수 있다. 
+
+- **원형 배열**로 구현 : **Circular Queue** 
+
+- 연결 리스트로 구현
+
+#### 우선순위 큐
+  
