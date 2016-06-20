@@ -10,7 +10,7 @@
 #### 특성
 큐의 주된 연산에는 
 - EnQueue : 큐의 끝rear 에 데이터 삽입
-- DeQueue : 큐의 앞front 에서 데이터 삭제 
+- DeQueue : 큐의 앞front 에서 데이터 삭제     
 가 있다. 
 
 빈 큐에서 Dequeue를 하려고 하면 **undeflow** 예외가, 꽉 찬 큐에 EnQueue하려고 하면 **overflow** 예외가 난다. 
