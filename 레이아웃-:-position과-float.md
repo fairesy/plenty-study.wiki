@@ -40,6 +40,13 @@ absolute는 뷰포트에 상대적으로 위치가 지정되는 게 아니라 �
 ![Imgur](http://i.imgur.com/zq0YLrT.png)
 
 다단 레이아웃을 잡을 때 사용하는 경우가 많다. 박스가 주루룩 아래로 배치되는 것이 아니라 옆으로 나란히 배치되는 레이아웃. 
+```css
+div{
+    width: 200px;
+    float: left;
+    border: 2px solid #FDC72F;
+}
+```
 ![Imgur](http://i.imgur.com/TIWydOB.png)
 
 그런데 여기에서 네 번째 단락이 이상하게 위치된다. 원래 기대했던 것은 
