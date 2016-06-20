@@ -70,5 +70,24 @@ div{
 
 같은 방식으로 박스의 오른쪽을 비우거나, 양쪽을 다 비울 수도 있다. 
 
+#### clearfix 핵 : float 부모 요소의 문제점 해결책
+부모 요소가 float 요소들만들 포함한다면, 일부 브라우저는 부모 요소의 높이를 0픽셀로 처리한다...! 그래서 본문 레이아웃을 float를 사용해서 다단 레이아웃으로 잡고 그 아래에 footer가 오도록 한다고 하면 흔히 이런 문제가 생긴다. 
+![Imgur](http://i.imgur.com/rvNbxh1.png)
+float요소들을 가지고 있는 부모 요소의 높이 0픽셀인줄 알고 footer가 저렇게 위로 가는 것이다. 이러한 문제를 해결하기 위한 것이 **clearfix 핵**이라 불리는 방법이다.    
+
+가장 간단하게는 부모 요소에 **overflow : auto;**를 적용한다. 
+```html
+<main class="clearfix">
+  <div>Lorem ....</div> *6
+</main>
+<footer></footer>
+```
+```css
+.clearfix{
+  overflow : auto;
+}
+```
+![Imgur](http://i.imgur.com/AgJWeD6.png)
+
 #### 참고
 [CSS 레이아웃을 배웁시다](http://ko.learnlayout.com/position.html)
