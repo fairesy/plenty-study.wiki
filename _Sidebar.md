@@ -6,7 +6,8 @@
 * [[큐 Queue | 큐 Queue]]
 * [[리스트 List | 리스트 List]]
 * [[연결 리스트 Linked List | 연결 리스트 Linked List]]
-* [[트리 Tree | 트리 Tree]]    
+* [[트리 Tree | 트리 Tree]] 
+* [[그래프 Graph | 그래프 Graph]]    
 
 ----
 * [[정렬 알고리즘 sorting | 정렬 알고리즘 sorting]]
