@@ -55,4 +55,6 @@ public class TestList {
         System.out.println(pitches.remove(0));
     }
 }
-```
+```    
+
+선언할 때 우선 List로 하고 객체 생성때 자유롭게 바꿀 수 있다는 얘기적인 얘기
