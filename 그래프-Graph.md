@@ -31,3 +31,7 @@
 - 너비 우선 검색(Breadth First Search, BFS)
 
 ![graph search](http://i.imgur.com/ff8RfWM.png)
+
+#### 참고자료 
+http://manducku.tistory.com/21    
+http://mclab.silla.ac.kr/lecture/201401/ds/ds_lecture_08.pdf    
