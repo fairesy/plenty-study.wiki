@@ -21,3 +21,13 @@
 
 
 #### and 구현
+그래프를 표현하는 방식
+- 인접 행렬
+- 인접 리스트
+- 인접 집합 
+
+그래프를 탐색하는 방법
+- 깊이 우선 검색(Depth First Search, DFS)
+- 너비 우선 검색(Breadth First Search, BFS)
+
+![graph search](http://i.imgur.com/ff8RfWM.png)
