@@ -9,3 +9,4 @@ http://ko.visualgo.net/sorting
 2. Bubble Sort
  - 한큐에 이해가는 동영상
 https://www.youtube.com/watch?v=lyZQPjUT5B4
+`<iframe width="560" height="315" src="https://www.youtube.com/embed/lyZQPjUT5B4" frameborder="0" allowfullscreen></iframe>`
