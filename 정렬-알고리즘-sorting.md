@@ -11,5 +11,6 @@ http://ko.visualgo.net/sorting
 https://www.youtube.com/watch?v=lyZQPjUT5B4
 <iframe width="560" height="315" src="https://www.youtube.com/embed/lyZQPjUT5B4" frameborder="0" allowfullscreen></iframe>
 
-3. Selection Sort
+3. Selection Sort    
+
 ![이해는 모션으로](http://piratelearner.com/static/media/images/admin/2015/10/13/selection.gif)
